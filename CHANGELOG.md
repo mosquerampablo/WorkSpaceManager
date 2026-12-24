@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.3.0...v0.3.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **cd:** fix YAML indentation in production deploy workflow ([2da8796](https://github.com/mosquerampablo/WorkSpaceManager/commit/2da8796abdc9e5c5e2d440d2113507a8c8922852))
+* **cd:** fix YAML indentation in production deploy workflow ([75f0faa](https://github.com/mosquerampablo/WorkSpaceManager/commit/75f0faad9aa986cded20d705ada5024587866699))
+
 ## [0.3.0](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.2.0...v0.3.0) (2026-12-24)
 
 
