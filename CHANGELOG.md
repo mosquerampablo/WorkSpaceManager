@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.2.0...v0.3.0) (2026-12-24)
+
+
+### Features
+
+* **deps:** add dayjs dependency for integration test ([3a48890](https://github.com/mosquerampablo/WorkSpaceManager/commit/3a488905d7a794f3b618287da97709d72b973638))
+* **deps:** add dayjs dependency for integration test ([57a86d7](https://github.com/mosquerampablo/WorkSpaceManager/commit/57a86d7d61d6478f04433c58ce1092b0925c96ad))
+
 ## [0.2.0](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.1.0...v0.2.0) (2026-12-21)
 
 
