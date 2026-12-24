@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.3.1...v0.3.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **cd:** pass build context to docker build ([974bdae](https://github.com/mosquerampablo/WorkSpaceManager/commit/974bdaeb9d31e9da6f780b4cd3908cad996d54fd))
+* **cd:** pass build context to docker build ([507134d](https://github.com/mosquerampablo/WorkSpaceManager/commit/507134d4bfbf788be85b6f082074f2c264cb55f4))
+
 ## [0.3.1](https://github.com/mosquerampablo/WorkSpaceManager/compare/v0.3.0...v0.3.1) (2026-12-24)
 
 
