@@ -37,7 +37,7 @@ jobs:
           if [ -f Dockerfile ]; then
             docker build -t "$IMAGE_TAG" .
           else
-            printf 'FROM alpine:3.20\nWORKDIR /app\nCOPY README.md /app/README.md\nCMD ["sh", "-c", "echo WorkSpaceManager production container verified && ls -la /app"]\n' | docker build -t "$IMAGE_TAG" -
+            printf 'FROM alpine:3.20\nWORKDIR /app\nCOPY README.md /app/README.md\nCMD ["sh", "-c", "echo WorkSpaceManager production container verified && ls -la /app"]\n' | docker build -t "$IMAGE_TAG" -f - .
           fi
           docker run --rm "$IMAGE_TAG"
 
